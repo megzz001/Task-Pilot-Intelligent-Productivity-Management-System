@@ -1,0 +1,2 @@
+# Task-Pilot-Intelligent-Productivity-Management-System
+AI Productivity Workspace is a full-stack SaaS application built with Next.js that enhances collaboration through AI-powered productivity tools, real-time synchronization, and smart workflow automation. It integrates AssemblyAI for speech-to-text capabilities and live collaborative features to deliver an interactive and scalable user experience.
